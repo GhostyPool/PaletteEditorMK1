@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="minhook">
+      <UniqueIdentifier>{b4626202-1ab1-44fc-8988-c56efbd49471}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="minhook\src">
+      <UniqueIdentifier>{f414c921-4b83-46eb-94ea-ca550e5e976c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="minhook\include">
+      <UniqueIdentifier>{b3fb33b6-3c13-49c2-854e-4a760290a991}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="minhook\src\hde">
+      <UniqueIdentifier>{b7dbd9b5-dcb1-44ed-b085-ac0c3b325ba3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utils">
+      <UniqueIdentifier>{73e56dec-4a0c-4be1-bc0e-ec73ef083a2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="utils\modutils">
+      <UniqueIdentifier>{9124d70b-858f-49d5-b2a5-42705e3f6f07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="plugin">
+      <UniqueIdentifier>{3d350ad2-8c1d-4b67-93c8-56859cf47f84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PaletteEditor">
+      <UniqueIdentifier>{669636fc-f915-4ec2-a10a-8fb0356b726a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EHP">
+      <UniqueIdentifier>{d31f0cda-ff40-4df5-9416-9964e3db1330}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="unreal">
+      <UniqueIdentifier>{85f385af-0cd4-4ee3-914f-cc56ca67c595}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImGui">
+      <UniqueIdentifier>{cfd6dad1-d676-453c-a7b2-cdfd99b3c1bc}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="minhook\include\MinHook.h">
+      <Filter>minhook\include</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\src\buffer.h">
+      <Filter>minhook\src</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\src\trampoline.h">
+      <Filter>minhook\src</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\src\hde\hde32.h">
+      <Filter>minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\src\hde\hde64.h">
+      <Filter>minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\src\hde\pstdint.h">
+      <Filter>minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\src\hde\table32.h">
+      <Filter>minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="minhook\src\hde\table64.h">
+      <Filter>minhook\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\addr.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\IniReader.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\log.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\utils.h">
+      <Filter>utils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\modutils\MemoryMgr.h">
+      <Filter>utils\modutils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\modutils\Patterns.h">
+      <Filter>utils\modutils</Filter>
+    </ClInclude>
+    <ClInclude Include="utils\modutils\Trampoline.h">
+      <Filter>utils\modutils</Filter>
+    </ClInclude>
+    <ClInclude Include="core.h" />
+    <ClInclude Include="plugin\PatternSolver.h">
+      <Filter>plugin</Filter>
+    </ClInclude>
+    <ClInclude Include="plugin\Settings.h">
+      <Filter>plugin</Filter>
+    </ClInclude>
+    <ClInclude Include="EHP\SDK.h">
+      <Filter>EHP</Filter>
+    </ClInclude>
+    <ClInclude Include="unreal\FName.h">
+      <Filter>unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="unreal\FString.h">
+      <Filter>unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="unreal\TArray.h">
+      <Filter>unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="unreal\UObject.h">
+      <Filter>unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="unreal\UTexture2D.h">
+      <Filter>unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="unreal\FWeakObjectPtr.h">
+      <Filter>unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="PaletteEditor\PaletteEditor.h">
+      <Filter>PaletteEditor</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGui\ImGui.h">
+      <Filter>ImGui</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="pch.cpp" />
+    <ClCompile Include="minhook\src\buffer.c">
+      <Filter>minhook\src</Filter>
+    </ClCompile>
+    <ClCompile Include="minhook\src\hook.c">
+      <Filter>minhook\src</Filter>
+    </ClCompile>
+    <ClCompile Include="minhook\src\trampoline.c">
+      <Filter>minhook\src</Filter>
+    </ClCompile>
+    <ClCompile Include="minhook\src\hde\hde32.c">
+      <Filter>minhook\src\hde</Filter>
+    </ClCompile>
+    <ClCompile Include="minhook\src\hde\hde64.c">
+      <Filter>minhook\src\hde</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\addr.cpp">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\IniReader.cpp">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\log.cpp">
+      <Filter>utils</Filter>
+    </ClCompile>
+    <ClCompile Include="utils\modutils\Patterns.cpp">
+      <Filter>utils\modutils</Filter>
+    </ClCompile>
+    <ClCompile Include="plugin\PatternSolver.cpp">
+      <Filter>plugin</Filter>
+    </ClCompile>
+    <ClCompile Include="plugin\Settings.cpp">
+      <Filter>plugin</Filter>
+    </ClCompile>
+    <ClCompile Include="EHP\SDK.cpp">
+      <Filter>EHP</Filter>
+    </ClCompile>
+    <ClCompile Include="unreal\FName.cpp">
+      <Filter>unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="unreal\FString.cpp">
+      <Filter>unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="unreal\UTexture2D.cpp">
+      <Filter>unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="unreal\FWeakObjectPtr.cpp">
+      <Filter>unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="PaletteEditor\PaletteData.cpp">
+      <Filter>PaletteEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="PaletteEditor\PaletteUI.cpp">
+      <Filter>PaletteEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="PaletteEditor\Tick.cpp">
+      <Filter>PaletteEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="PaletteEditor\Menu.cpp">
+      <Filter>PaletteEditor</Filter>
+    </ClCompile>
+    <ClCompile Include="PaletteEditor\PaletteEditor.cpp">
+      <Filter>PaletteEditor</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
